@@ -1,0 +1,1 @@
+Coming from the world of rails/grails or django, the android db access can be a little frustrating at times. This project is an effort to minimize (hopefully eliminate) that and provide an easy to use, efficient api to help interact with database.
