@@ -18,61 +18,61 @@ _Usage_
 Include the `android:name` attribute in the `application` tag. SugarApp extends android’s Application and initiates the database creation for the project. By including the attribute, you’re basically starting with SugarApp instead of android’s Application class. If you intend to write your own Application class, you can extend SugarApp.
 
 
-`<?xml version="1.0" encoding="utf-8"?>
+`<?xml version="1.0" encoding="utf-8"?>`
 
-<manifest..>
+`<manifest..>`
 
-<application.. android:name="com.orm.SugarApp">
+`<application.. android:name="com.orm.SugarApp">`
 
-.....
+`.....`
 
-</application>
+`</application>`
 
-</manifest>`
+`</manifest>`
 
 **Entities**
 
 The entities need to inherit from `SugarRecord` including a typed parameter. SugarRecord provides for all the CRUD methods that will be available to the entity classes.
 
-`public class Note extends SugarRecord<Note>{
+`public class Note extends SugarRecord<Note>{`
 
-     private String title;
+`     private String title;`
 
-     private String description;
+`     private String description;`
 
-     public Note(Context context){
+`     public Note(Context context){`
 
-       super(context);
+`       super(context);`
 
-     }
+`     }`
 
-     ...
+`     ...`
 
-}`
+`}`
 
 Thats about it. Configuration is done. You’re ready to dive into the sweetness of Sugar. (OK.. I couldn’t stop myself from saying this.)
 
 _# inserting values_
 
-`Note note = new Note(context, "Note 1");
+`Note note = new Note(context, "Note 1");`
 
-note.save();`
+`note.save();`
  
 _# query_
 
-`Note.findById(context, Note.class, 1);
+`Note.findById(context, Note.class, 1);`
 
-Note.find(context, Note.class, "title=?", new String[]{"Note 1"});`
+`Note.find(context, Note.class, "title=?", new String[]{"Note 1"});`
  
 _# delete_
 
-`Note note = Note.findById(context, Note.class, 1);
+`Note note = Note.findById(context, Note.class, 1);`
 
-note.delete();`
+`note.delete();`
  
 _# few more.._
-`Note.listAll(context, Note.class);
+`Note.listAll(context, Note.class);`
 
-Note.deleteAll(context, Note.class);`
+`Note.deleteAll(context, Note.class);`
 
 Nice.. All done. Happy Android hacking.
