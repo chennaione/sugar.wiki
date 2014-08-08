@@ -10,3 +10,5 @@ Features targeted for Release 1.4: (Not in priority order)
 - [ ] Improve Select & Conditions of Query Builder
 - [ ] Improve Exception propagation
 - [ ] Travis build integration
+- [ ] Add documentation
+- [ ] Add tests
