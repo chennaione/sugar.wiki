@@ -6,7 +6,7 @@ Features targeted for Release 1.4: (Not in priority order)
 - [ ] Saving collections
 - [ ] including pre populated db
 - [ ] migrating from non orm projects
-- [ ] ability to specify column names and properties
+- [x] ability to specify column names and properties
 - [ ] Improve Select & Conditions of Query Builder
 - [ ] Improve Exception propagation
 - [ ] Travis build integration
