@@ -1,7 +1,7 @@
 Features targeted for Release 1.4: (Not in priority order)
 
 - [x] remove dependency on sugar record inheritance
-- [ ] remove dependency on SugarApp inheritance
+- [x] remove dependency on SugarApp inheritance
 - [ ] Many to many relationship support 
 - [ ] Saving collections
 - [ ] including pre populated db
