@@ -9,6 +9,6 @@ Features targeted for Release 1.4: (Not in priority order)
 - [x] ability to specify column names and properties
 - [ ] Improve Select & Conditions of Query Builder
 - [ ] Improve Exception propagation
-- [ ] Travis build integration
+- [x] Travis build integration
 - [ ] Add documentation
 - [ ] Add tests
