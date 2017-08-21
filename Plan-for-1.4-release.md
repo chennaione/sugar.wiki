@@ -12,3 +12,4 @@ Features targeted for Release 1.4: (Not in priority order)
 - [x] Travis build integration
 - [ ] Add documentation
 - [ ] Add tests
+...
